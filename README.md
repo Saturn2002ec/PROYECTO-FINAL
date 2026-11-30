@@ -39,16 +39,6 @@ El sistema procesa datos históricos e hiperlocales (como humedad y tiempos ópt
 
 ---
 
-##  Equipo de Trabajo
-
-Proyecto desarrollado para la asignatura de **Fundamentos de Sistemas de la Información** de la **Pontificia Universidad Católica del Ecuador (PUCE)**.
-
-* **Jessica Basantes**
-* **Andrés Illanes**
-* **Madeleyne Garnica**
-
----
-
 ##  Requisitos e Instalación
 
 ### Prerrequisitos
