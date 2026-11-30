@@ -126,3 +126,12 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+import mongoengine
+
+mongoengine.connect(
+    db='erp_pts_db',
+    host='mongodb://localhost:27017/erp_pts_db'
+)
+
+
