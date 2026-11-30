@@ -1,5 +1,5 @@
 # PROYECTO-FINAL
-# P.S.T. (Post-Traumatic Stress)
+# P.T.S. (Post-Traumatic Stress)
 > **Sistema Inteligente para Floricultura: Análisis Predictivo de Siembra, Riego y Cosecha**
 
 ---
